@@ -10,7 +10,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.component.Consumable;
 import net.minecraft.world.item.component.Consumables;
 import net.minecraft.world.item.consume_effects.ApplyStatusEffectsConsumeEffect;
-import net.neoforged.neoforge.common.NeoForge;
+import net.minecraftforge.common.MinecraftForge;
 import org.jetbrains.annotations.Nullable;
 import itamio.appleskinport.api.event.FoodValuesEvent;
 
@@ -66,7 +66,7 @@ public class FoodHelper
 		ConsumableFood defaultFood = getDefaultFoodValues(itemStack, player);
 
 		FoodValuesEvent foodValuesEvent = new FoodValuesEvent(player, itemStack, defaultFood.food(), defaultFood.food());
-		NeoForge.EVENT_BUS.post(foodValuesEvent);
+		MinecraftForge.EVENT_BUS.post(foodValuesEvent);
 
 		return new QueriedFoodResult(foodValuesEvent.defaultFoodProperties, foodValuesEvent.modifiedFoodProperties, defaultFood.consumable(), itemStack);
 	}

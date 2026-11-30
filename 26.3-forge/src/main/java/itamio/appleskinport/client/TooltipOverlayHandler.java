@@ -18,7 +18,7 @@ import net.minecraft.world.item.component.TooltipDisplay;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.client.event.RegisterClientTooltipComponentFactoriesEvent;
 import net.minecraftforge.client.event.RenderTooltipEvent;
-import net.neoforged.neoforge.common.NeoForge;
+import net.minecraftforge.common.MinecraftForge;
 import org.joml.Matrix3x2fStack;
 import itamio.appleskinport.ModConfig;
 import itamio.appleskinport.api.event.TooltipOverlayEvent;
@@ -31,7 +31,7 @@ public class TooltipOverlayHandler
 {
 	public static void init()
 	{
-		NeoForge.EVENT_BUS.register(new TooltipOverlayHandler());
+		MinecraftForge.EVENT_BUS.register(new TooltipOverlayHandler());
 	}
 
 	public static void register(RegisterClientTooltipComponentFactoriesEvent event)
@@ -122,7 +122,7 @@ public class TooltipOverlayHandler
 
 			// Notify everyone that we should render tooltip overlay
 			TooltipOverlayEvent.Render renderEvent = new TooltipOverlayEvent.Render(itemStack, x, y, guiGraphics, defaultFood, modifiedFood);
-			NeoForge.EVENT_BUS.post(renderEvent);
+			MinecraftForge.EVENT_BUS.post(renderEvent);
 			if (renderEvent.isCanceled())
 				return;
 
@@ -276,7 +276,7 @@ public class TooltipOverlayHandler
 
 		// Notify everyone that we should render tooltip overlay
 		TooltipOverlayEvent.Pre prerenderEvent = new TooltipOverlayEvent.Pre(hoveredStack, defaultFood, modifiedFood);
-		NeoForge.EVENT_BUS.post(prerenderEvent);
+		MinecraftForge.EVENT_BUS.post(prerenderEvent);
 		if (prerenderEvent.isCanceled())
 			return;
 

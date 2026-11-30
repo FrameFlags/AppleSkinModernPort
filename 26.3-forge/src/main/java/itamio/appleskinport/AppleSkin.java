@@ -4,7 +4,7 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.fml.loading.FMLEnvironment;
 import net.minecraftforge.client.event.RegisterClientTooltipComponentFactoriesEvent;
-import net.minecraftforge.client.event.RegisterGuiLayersEvent;
+import net.minecraftforge.client.event.RenderGuiEvent;
 import itamio.appleskinport.client.HUDOverlayHandler;
 import itamio.appleskinport.client.TooltipOverlayHandler;
 
@@ -18,7 +18,7 @@ public class AppleSkin {
         var bus = FMLJavaModLoadingContext.get().getModEventBus();
         if (FMLEnvironment.dist.isClient()) {
             bus.addListener(this::preInitClient);
-            bus.addListener(this::onRegisterHudHandler);
+            bus.addListener(this::onRenderGui);
             bus.addListener(this::onRegisterClientTooltipComponentFactories);
         }
     }
@@ -28,7 +28,7 @@ public class AppleSkin {
     private void onRegisterClientTooltipComponentFactories(RegisterClientTooltipComponentFactoriesEvent e) {
         TooltipOverlayHandler.register(e);
     }
-    private void onRegisterHudHandler(RegisterGuiLayersEvent e) {
-        HUDOverlayHandler.register(e);
+    private void onRenderGui(RenderGuiEvent.Post e) {
+        HUDOverlayHandler.renderAll(e.getGuiGraphics(), e.getPartialTick());
     }
 }

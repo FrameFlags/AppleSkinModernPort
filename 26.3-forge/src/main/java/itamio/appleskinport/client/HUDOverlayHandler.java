@@ -13,11 +13,11 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.food.FoodData;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.ItemStack;
-import net.minecraftforge.client.event.ClientTickEvent;
+import net.minecraftforge.event.TickEvent.ClientTickEvent;
 import net.minecraftforge.client.event.RegisterGuiLayersEvent;
-import net.neoforged.neoforge.client.gui.GuiLayer;
-import net.neoforged.neoforge.client.gui.VanillaGuiLayers;
-import net.neoforged.neoforge.common.NeoForge;
+import net.minecraftforge.neoforge.client.gui.GuiLayer;
+import net.minecraftforge.client.gui.overlay.VanillaGuiLayers;
+import net.minecraftforge.common.MinecraftForge;
 import org.jetbrains.annotations.Nullable;
 import itamio.appleskinport.ModConfig;
 import itamio.appleskinport.ModInfo;
@@ -42,27 +42,21 @@ public class HUDOverlayHandler
 
 	public static void register(RegisterGuiLayersEvent event)
 	{
-		// register dummy layers that just store the gui.leftHeight/gui.rightHeight
-		// before they get modified during the rendering of the health/food HUD
-		event.registerBelow(
-			VanillaGuiLayers.PLAYER_HEALTH,
-			Identifier.fromNamespaceAndPath(ModInfo.MODID, "health_offset"),
-			(guiGraphics, deltaTracker) -> healthIconsOffset = Minecraft.getInstance().gui.hud.leftHeight
-		);
-		event.registerBelow(
-			VanillaGuiLayers.FOOD_LEVEL,
-			Identifier.fromNamespaceAndPath(ModInfo.MODID, "food_offset"),
-			(guiGraphics, deltaTracker) -> foodIconsOffset = Minecraft.getInstance().gui.hud.rightHeight
-		);
+		// Forge variants render the overlays from a RenderGuiEvent.Post listener instead.
+	}
 
-		// register overlays/underlays.
-		event.registerAbove(VanillaGuiLayers.PLAYER_HEALTH, HealthOverlay.ID, new HealthOverlay());
-		event.registerAbove(VanillaGuiLayers.FOOD_LEVEL, HungerOverlay.ID, new HungerOverlay());
-		event.registerAbove(VanillaGuiLayers.FOOD_LEVEL, SaturationOverlay.ID, new SaturationOverlay());
-		event.registerBelow(VanillaGuiLayers.FOOD_LEVEL, ExhaustionOverlay.ID, new ExhaustionOverlay());
-
-		// register tick callback.
-		NeoForge.EVENT_BUS.addListener(HUDOverlayHandler::onClientTick);
+	public static void renderAll(GuiGraphics guiGraphics, float partialTicks)
+	{
+		Minecraft mc = Minecraft.getInstance();
+		if (mc.player == null || mc.options.hideGui) return;
+		int top = mc.gui.getGuiTicks() > 0 ? mc.getWindow().getGuiScaledHeight() - 49 : 0;
+		int left = guiGraphics.guiWidth() / 2 - 91;
+		int right = guiGraphics.guiWidth() / 2 + 91;
+		int guiTicks = mc.gui.getGuiTicks();
+		new HealthOverlay().render(mc, mc.player, guiGraphics, left, right, top, guiTicks);
+		new HungerOverlay().render(mc, mc.player, guiGraphics, left, right, top, guiTicks);
+		new SaturationOverlay().render(mc, mc.player, guiGraphics, left, right, top, guiTicks);
+		new ExhaustionOverlay().render(mc, mc.player, guiGraphics, left, right, top, guiTicks);
 	}
 
 	public static abstract class Overlay implements GuiLayer
@@ -115,7 +109,7 @@ public class HUDOverlayHandler
 
 			// notify everyone that we should render estimated health hud
 			if (healthRenderEvent != null)
-				NeoForge.EVENT_BUS.post(healthRenderEvent);
+				MinecraftForge.EVENT_BUS.post(healthRenderEvent);
 
 			if (healthRenderEvent != null && !healthRenderEvent.isCanceled())
 				drawHealthOverlay(healthRenderEvent, player, flashAlpha, guiTicks);
@@ -158,7 +152,7 @@ public class HUDOverlayHandler
 
 			// notify everyone that we should render hunger hud overlay
 			HUDOverlayEvent.HungerRestored renderRenderEvent = new HUDOverlayEvent.HungerRestored(stats.getFoodLevel(), heldItem, modifiedFoodProperties, right, top - foodIconsOffset, guiGraphics);
-			NeoForge.EVENT_BUS.post(renderRenderEvent);
+			MinecraftForge.EVENT_BUS.post(renderRenderEvent);
 			if (renderRenderEvent.isCanceled())
 				return;
 
@@ -195,7 +189,7 @@ public class HUDOverlayHandler
 
 			// notify everyone that we should render saturation hud overlay
 			if (!saturationRenderEvent.isCanceled())
-				NeoForge.EVENT_BUS.post(saturationRenderEvent);
+				MinecraftForge.EVENT_BUS.post(saturationRenderEvent);
 
 			// the render saturation event maybe cancelled by other mods
 			if (saturationRenderEvent.isCanceled())
@@ -246,7 +240,7 @@ public class HUDOverlayHandler
 
 			// Notify everyone that we should render exhaustion hud overlay
 			HUDOverlayEvent.Exhaustion renderEvent = new HUDOverlayEvent.Exhaustion(exhaustion, right, top - foodIconsOffset, guiGraphics);
-			NeoForge.EVENT_BUS.post(renderEvent);
+			MinecraftForge.EVENT_BUS.post(renderEvent);
 			if (!renderEvent.isCanceled())
 				drawExhaustionOverlay(renderEvent, player, 1f);
 		}

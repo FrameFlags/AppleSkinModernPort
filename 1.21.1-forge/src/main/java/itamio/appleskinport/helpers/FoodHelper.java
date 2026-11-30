@@ -10,7 +10,7 @@ import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.GameRules;
 import net.minecraft.world.level.Level;
-import net.neoforged.neoforge.common.NeoForge;
+import net.minecraftforge.common.MinecraftForge;
 import org.jetbrains.annotations.Nullable;
 import itamio.appleskinport.api.event.FoodValuesEvent;
 
@@ -60,7 +60,7 @@ public class FoodHelper
 		FoodProperties defaultFood = getDefaultFoodValues(itemStack, player);
 
 		FoodValuesEvent foodValuesEvent = new FoodValuesEvent(player, itemStack, defaultFood, defaultFood);
-		NeoForge.EVENT_BUS.post(foodValuesEvent);
+		MinecraftForge.EVENT_BUS.post(foodValuesEvent);
 
 		return new QueriedFoodResult(foodValuesEvent.defaultFoodProperties, foodValuesEvent.modifiedFoodProperties, itemStack);
 	}
