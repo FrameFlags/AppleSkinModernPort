@@ -1,6 +1,6 @@
 {
   "required": true,
-  "package": "squeek.appleskinport.mixin",
+  "package": "itamio.appleskinport.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
     "ServerPlayerMixin",
