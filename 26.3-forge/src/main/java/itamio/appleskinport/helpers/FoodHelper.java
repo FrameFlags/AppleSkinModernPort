@@ -13,7 +13,6 @@ import net.minecraft.world.item.consume_effects.ApplyStatusEffectsConsumeEffect;
 import net.neoforged.neoforge.common.NeoForge;
 import org.jetbrains.annotations.Nullable;
 import itamio.appleskinport.api.event.FoodValuesEvent;
-import itamio.appleskinport.network.MessageNaturalRegenerationSync;
 
 public class FoodHelper
 {
