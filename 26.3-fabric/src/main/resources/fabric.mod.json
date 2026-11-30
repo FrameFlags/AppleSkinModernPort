@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "appleskinmodernport",
+  "version": "${version}",
+  "name": "Apple Skin modern port of squeek502",
+  "description": "Exact modern port of AppleSkin by squeek502 (https://github.com/squeek502/AppleSkin, Unlicense). Heavy credit to squeek502 for the original mod, visuals and logic; modern port by Itamio.",
+  "authors": [
+    "squeek502 (original AppleSkin)",
+    "Itamio (modern port)"
+  ],
+  "contact": {
+    "sources": "https://github.com/squeek502/AppleSkin",
+    "homepage": "https://github.com/FrameFlags/AppleSkinModernPort",
+    "issues": "https://github.com/FrameFlags/AppleSkinModernPort/issues"
+  },
+  "license": "Unlicense",
+  "icon": "assets/appleskin/appleskin.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "itamio.appleskinport.AppleSkin"
+    ]
+  },
+  "mixins": [
+    "appleskinport.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.10",
+    "fabric-api": "*"
+  },
+  "breaks": {
+    "roughlyenoughitems": "<6.0.306-alpha"
+  },
+  "custom": {
+    "configured": {
+      "providers": [
+        "squeek.appleskin.gui.ConfiguredConfigProvider"
+      ]
+    }
+  }
+}

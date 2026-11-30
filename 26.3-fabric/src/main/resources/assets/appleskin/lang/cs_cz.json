@@ -1,0 +1,16 @@
+{
+  "text.autoconfig.appleskinport.title": "AppleSkin",
+  "text.autoconfig.appleskinport.option.showFoodValuesInTooltip": "Zobrazit hodnoty jídla v nápovědě",
+  "text.autoconfig.appleskinport.option.showFoodValuesInTooltipAlways": "Vždy zobrazovat hodnoty jídla v nápovědě",
+  "text.autoconfig.appleskinport.option.showFoodValuesHudOverlay": "Zobrazit obnovení hladu z drženého jídla",
+  "text.autoconfig.appleskinport.option.showFoodValuesHudOverlayWhenOffhand": "Zobrazeit překryvy pro jídlo v režimu mimo dosah ruky",
+  "text.autoconfig.appleskinport.option.showFoodHealthHudOverlay": "Zobrazit překrytí odhadovaného stavu",
+  "text.autoconfig.appleskinport.option.showFoodExhaustionHudUnderlay": "Zobrazit odkrytí hladu",
+  "text.autoconfig.appleskinport.option.showSaturationHudOverlay": "Zobrazit překrytí sytosti",
+  "text.autoconfig.appleskinport.option.showFoodDebugInfo": "Zobrazit hodnoty jídla na obrazovce ladění",
+  "text.autoconfig.appleskinport.option.showVanillaAnimationsOverlay": "Animovat ikony hladu (HUD) tak, aby odpovídaly Minecraftu",
+  "text.autoconfig.appleskinport.option.maxHudOverlayFlashAlpha": "Neprůhlednost blikajících ikon hladu (HUD)",
+
+  "modmenu.summaryTranslation.appleskinport": "Přidá různá vylepšení HUD související s jídlem",
+  "modmenu.descriptionTranslation.appleskinport": "Přidává různá vylepšení ukazatele hladu (související s jídlem)"
+}

@@ -13,6 +13,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - { variant: 26.3-fabric, java: '25', gradle: '9.8.2', artifact: appleskinmodernport-26.3-fabric }
           - { variant: 26.3-neoforge, java: '25', gradle: '9.2.1', artifact: appleskinmodernport-26.3-neoforge }
     steps:
       - uses: actions/checkout@v4

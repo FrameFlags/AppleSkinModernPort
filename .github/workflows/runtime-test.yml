@@ -13,6 +13,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - { variant: 26.3-fabric,    mc: '26.3',    loader: fabric,   mrt: fabric,   java: '25', gradle: '9.8.2',  api: 0.165.0, mode: vanilla, control: positive }
           - { variant: 26.3-neoforge,    mc: '26.3',    loader: neoforge, mrt: neoforge, java: '25', gradle: '9.2.1',  api: none,      mode: vanilla,   control: positive }
           # Negative controls: vanilla launch without the mod must NOT emit the marker.
     steps:
