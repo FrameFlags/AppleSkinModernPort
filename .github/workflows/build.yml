@@ -13,7 +13,19 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - { variant: 1.20.1-fabric,   java: '21', gradle: '9.5.1',  artifact: appleskinmodernport-1.20.1-fabric }
+          - { variant: 1.20.1-forge,    java: '17', gradle: '8.14.5', artifact: appleskinmodernport-1.20.1-forge }
+          - { variant: 1.21.1-fabric,   java: '21', gradle: '9.5.0',  artifact: appleskinmodernport-1.21.1-fabric }
+          - { variant: 1.21.1-forge,    java: '21', gradle: '8.14.5', artifact: appleskinmodernport-1.21.1-forge }
+          - { variant: 1.21.1-neoforge, java: '21', gradle: '9.2.1',  artifact: appleskinmodernport-1.21.1-neoforge }
+          - { variant: 1.21.4-fabric,   java: '21', gradle: '9.5.0',  artifact: appleskinmodernport-1.21.4-fabric }
+          - { variant: 1.21.4-neoforge, java: '21', gradle: '9.2.1',  artifact: appleskinmodernport-1.21.4-neoforge }
+          - { variant: 1.21.8-fabric,   java: '21', gradle: '9.5.0',  artifact: appleskinmodernport-1.21.8-fabric }
+          - { variant: 1.21.8-neoforge, java: '21', gradle: '9.2.1',  artifact: appleskinmodernport-1.21.8-neoforge }
+          - { variant: 1.21.11-fabric,  java: '21', gradle: '9.5.0',  artifact: appleskinmodernport-1.21.11-fabric }
+          - { variant: 1.21.11-neoforge,java: '21', gradle: '9.2.1',  artifact: appleskinmodernport-1.21.11-neoforge }
           - { variant: 26.3-fabric,     java: '25', gradle: '9.8.2',  artifact: appleskinmodernport-26.3-fabric }
+          - { variant: 26.3-forge,      java: '25', gradle: '9.7.1',  artifact: appleskinmodernport-26.3-forge }
           - { variant: 26.3-neoforge,   java: '25', gradle: '9.2.1',  artifact: appleskinmodernport-26.3-neoforge }
     steps:
       - uses: actions/checkout@v4
