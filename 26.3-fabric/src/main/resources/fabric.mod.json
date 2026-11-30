@@ -19,6 +19,9 @@
   "entrypoints": {
     "client": [
       "itamio.appleskinport.AppleSkin"
+    ],
+    "main": [
+      "itamio.appleskinport.AppleSkinCommon"
     ]
   },
   "mixins": [
