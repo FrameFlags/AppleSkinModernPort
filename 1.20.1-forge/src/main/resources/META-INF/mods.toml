@@ -1,21 +1,21 @@
 modLoader="javafml"
 loaderVersion="[47,)"
-issueTrackerURL="https://github.com/squeek502/AppleSkin"
-license="The Unlicense"
-
+license="The Unlicense (original AppleSkin by squeek502)"
 [[mods]]
-modId="appleskinport"
-version="${file.jarVersion}"
-displayName="AppleSkin"
-#updateJSONURL=""
-displayURL="https://github.com/squeek502/AppleSkin"
-logoFile="appleskinport.png"
-authors="squeek"
-description="Adds various food-related HUD improvements"
-
-[[dependencies.appleskinport]]
-    modId="forge"
-    mandatory=true
-    versionRange="[47.0.12,)"
-    ordering="AFTER"
-    side="CLIENT"
+modId="appleskinmodernport"
+version="1.0.0"
+displayName="Apple Skin modern port of squeek502"
+authors="squeek502 (original AppleSkin), Itamio (modern port)"
+description="Exact modern port of AppleSkin by squeek502 (https://github.com/squeek502/AppleSkin, Unlicense). Heavy credit to squeek502."
+[[dependencies.appleskinmodernport]]
+ modId="forge"
+ mandatory=true
+ versionRange="[47,)"
+ ordering="NONE"
+ side="BOTH"
+[[dependencies.appleskinmodernport]]
+ modId="minecraft"
+ mandatory=true
+ versionRange="[1.20.1,1.21)"
+ ordering="NONE"
+ side="BOTH"
