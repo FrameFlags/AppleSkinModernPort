@@ -292,6 +292,11 @@ public class TooltipOverlayHandler
 		FoodProperties defaultFood = queriedFoodResult.defaultFoodProperties;
 		FoodProperties modifiedFood = queriedFoodResult.modifiedFoodProperties;
 
+		FoodValuesEvent foodValuesEvent = new FoodValuesEvent(mc.player, hoveredStack, defaultFood, modifiedFood);
+		NeoForge.EVENT_BUS.post(foodValuesEvent);
+		defaultFood = foodValuesEvent.defaultFoodProperties;
+		modifiedFood = foodValuesEvent.modifiedFoodProperties;
+
 		// Notify everyone that we should render tooltip overlay
 		TooltipOverlayEvent.Pre prerenderEvent = new TooltipOverlayEvent.Pre(hoveredStack, defaultFood, modifiedFood);
 		NeoForge.EVENT_BUS.post(prerenderEvent);
@@ -318,7 +323,7 @@ public class TooltipOverlayHandler
 		if (!shouldShowTooltip)
 			return false;
 
-		if (!FoodHelper.isFood(hoveredStack, player))
+		if (!FoodHelper.isFood(hoveredStack))
 			return false;
 
 		return true;

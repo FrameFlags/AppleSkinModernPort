@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Unlicense (original AppleSkin by squeek502)"
+[[mods]]
+modId="appleskinmodernport"
+version="1.0.0"
+displayName="Apple Skin modern port of squeek502"
+authors="squeek502 (original AppleSkin), Itamio (modern port)"
+description="Exact modern port of AppleSkin by squeek502 (https://github.com/squeek502/AppleSkin, Unlicense). Heavy credit to squeek502."
+[[dependencies.appleskinmodernport]]
+ modId="forge" 
+ mandatory=true
+ versionRange="[47,)"
+ ordering="NONE"
+ side="BOTH"
+[[dependencies.appleskinmodernport]]
+ modId="minecraft"
+ mandatory=true
+ versionRange="[1.21.1,1.22)"
+ ordering="NONE"
+ side="BOTH"

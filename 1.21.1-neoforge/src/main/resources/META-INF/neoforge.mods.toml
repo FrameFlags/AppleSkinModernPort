@@ -16,6 +16,6 @@ description="Adds various food-related HUD improvements"
 [[dependencies.appleskinport]]
     modId="neoforge"
     type="required"
-    versionRange="[21.0.0-beta,)"
+    versionRange="[20.5.14-beta,)"
     ordering="NONE"
     side="CLIENT"
