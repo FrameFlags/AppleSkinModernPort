@@ -16,6 +16,7 @@ public final class ModConfig {
     public static final class Value {
         private final double value;
         Value(double value) { this.value = value; }
+        Value(boolean value) { this.value = value ? 1 : 0; }
         public boolean get() { return value != 0; }
         public Double getDouble() { return value; }
         public Number getNumber() { return value; }
