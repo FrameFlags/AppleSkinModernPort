@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Unlicense (original AppleSkin by squeek502)"
+
+[[mods]]
+modId="appleskinmodernport"
+version="${mod_version}"
+displayName="Apple Skin modern port of squeek502"
+authors="squeek502 (original AppleSkin), Itamio (modern port)"
+description="""Exact modern port of AppleSkin by squeek502 (https://github.com/squeek502/AppleSkin, Unlicense). Adds food/hunger HUD improvements: saturation overlay, exhaustion underlay, food values on held food and tooltips, estimated health. Credit goes entirely to squeek502 for the original mod design, visuals, and logic; this is an unofficial modern port by Itamio."""
+
+[[dependencies.appleskinmodernport]]
+    modId="neoforge"
+    mandatory=true
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.appleskinmodernport]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
