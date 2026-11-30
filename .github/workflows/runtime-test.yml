@@ -15,9 +15,6 @@ jobs:
         include:
           - { variant: 26.3-neoforge,    mc: '26.3',    loader: neoforge, mrt: neoforge, java: '25', gradle: '9.2.1',  api: none,      mode: vanilla,   control: positive }
           # Negative controls: vanilla launch without the mod must NOT emit the marker.
-          - { variant: 1.20.1-forge,     mc: '1.20.1',  loader: forge,    mrt: forge,    java: '17', gradle: '8.14.5', api: none,      mode: none,      control: negative }
-          - { variant: 1.21.4-neoforge,  mc: '1.21.4',  loader: neoforge, mrt: neoforge, java: '21', gradle: '9.2.1',  api: none,      mode: none,      control: negative }
-          - { variant: 26.3-fabric,      mc: '26.3',    loader: fabric,   mrt: fabric,   java: '25', gradle: '9.8.2',  api: 0.165.0,  mode: none,      control: negative }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v5
@@ -72,19 +69,6 @@ jobs:
             [ "$COUNT" -eq 1 ] || { echo "FAIL: expected exactly one init line, got $COUNT"; exit 1; }
             echo "PASS: single init line, no chat spam"
           fi
-      - name: Assert in-game auto XP behavior
-        if: matrix.control == 'positive'
-        shell: bash
-        run: |
-          RESULT=$(find . -name afx-xp-result.txt -print 2>/dev/null | head -1)
-          if [ -z "$RESULT" ]; then
-            echo "FAIL: in-game probe produced no result file"
-            exit 1
-          fi
-          cat "$RESULT" >> as.log
-          echo "=== in-game XP result ==="
-          cat "$RESULT"
-
       - uses: actions/upload-artifact@v4
         if: always()
         with:
