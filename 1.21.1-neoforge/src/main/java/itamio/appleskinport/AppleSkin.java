@@ -27,7 +27,7 @@ public class AppleSkin {
                 "[Apple Skin modern port of squeek502] loaded on 1.21.1-neoforge (silent: no chat messages)\n" + marker + "\n");
         } catch (Exception ignored) {}
         bus.addListener(this::onRegisterPayloadHandler);
-        if (FMLEnvironment.getDist().isClient()) {
+        if (FMLEnvironment.dist.isClient()) {
             bus.addListener(this::preInitClient);
             bus.addListener(this::onRegisterHudHandler);
             bus.addListener(this::onRegisterClientTooltipComponentFactories);

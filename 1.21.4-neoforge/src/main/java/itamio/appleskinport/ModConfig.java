@@ -5,6 +5,7 @@ public final class ModConfig {
     private ModConfig() {}
     public static void init() {}
     public static void init(java.nio.file.Path path) {}
+    public static final Value SHOW_FOOD_DEBUG_INFO = new Value(true);
     public static final Value SHOW_FOOD_VALUES_IN_TOOLTIP = new Value(true);
     public static final Value ALWAYS_SHOW_FOOD_VALUES_TOOLTIP = new Value(true);
     public static final Value SHOW_SATURATION_OVERLAY = new Value(true);

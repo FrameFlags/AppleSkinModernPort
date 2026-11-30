@@ -11,6 +11,7 @@ repositories { }
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
 neoForge {
+    accessTransformers.from 'src/main/resources/META-INF/accesstransformer.cfg'
     version = neo_version
     mods {
         "${mod_id}" { sourceSet sourceSets.main }

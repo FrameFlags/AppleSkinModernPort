@@ -3,6 +3,7 @@ package itamio.appleskinport;
 /** Upstream AppleSkin defaults, hard-coded so the exact visuals/logic stay identical. */
 public final class ModConfig {
     private ModConfig() {}
+    public static final Value SHOW_FOOD_DEBUG_INFO = new Value(true);
     public static final Value SHOW_FOOD_VALUES_IN_TOOLTIP = new Value(true);
     public static final Value ALWAYS_SHOW_FOOD_VALUES_TOOLTIP = new Value(true);
     public static final Value SHOW_SATURATION_OVERLAY = new Value(true);
