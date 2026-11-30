@@ -1,0 +1,16 @@
+{
+  "text.autoconfig.appleskinport.title": "AppleSkin",
+  "text.autoconfig.appleskinport.option.showFoodValuesInTooltip": "Pokazuj wartości jedzenia w podpowiedziach",
+  "text.autoconfig.appleskinport.option.showFoodValuesInTooltipAlways": "Zawsze pokazuj wartości jedzenia w podpowiedziach",
+  "text.autoconfig.appleskinport.option.showFoodValuesHudOverlay": "Pokazuj głód przywracany z trzymanego jedzenia",
+  "text.autoconfig.appleskinport.option.showFoodValuesHudOverlayWhenOffhand": "Pokazuj nakładki dla jedzenia w ręce pobocznej",
+  "text.autoconfig.appleskinport.option.showFoodHealthHudOverlay": "Pokazuj nakładkę szacowanego zdrowia",
+  "text.autoconfig.appleskinport.option.showFoodExhaustionHudUnderlay": "Pokazuj nakładkę zmęczenia",
+  "text.autoconfig.appleskinport.option.showSaturationHudOverlay": "Pokazuj nakładkę nasycenia",
+  "text.autoconfig.appleskinport.option.showFoodDebugInfo": "Pokazuj wartości jedzenia w ekranie debugowania",
+  "text.autoconfig.appleskinport.option.showVanillaAnimationsOverlay": "Animuj ikony inwentarza, aby pasowały do Minecrafta",
+  "text.autoconfig.appleskinport.option.maxHudOverlayFlashAlpha": "Maksymalna przezroczystość blyszczących ikon inwentarza",
+
+  "modmenu.summaryTranslation.appleskinport": "Dodaje różne ulepszenia interfejsu związane z jedzeniem",
+  "modmenu.descriptionTranslation.appleskinport": "Dodaje różne ulepszenia interfejsu związane z jedzeniem"
+}

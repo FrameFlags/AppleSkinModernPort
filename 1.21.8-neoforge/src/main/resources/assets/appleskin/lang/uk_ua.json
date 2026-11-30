@@ -1,0 +1,15 @@
+{
+  "appleskinport.configuration.client": "AppleSkin",
+  "appleskinport.configuration.showFoodValuesInTooltip": "Показувати значення їжі у підказці",
+  "appleskinport.configuration.showFoodValuesInTooltipAlways": "Завжди показувати значення їжі у підказці",
+  "appleskinport.configuration.showFoodValuesHudOverlay": "Показувати відновлену ситність при утримуванні їжі",
+  "appleskinport.configuration.showFoodValuesHudOverlayWhenOffhand": "Показувати при утримуванні їжі у іншій руці",
+  "appleskinport.configuration.showFoodHealthHudOverlay": "Показувати приблизне відновлення здоров'я",
+  "appleskinport.configuration.showFoodExhaustionHudUnderlay": "Показувати виснаження",
+  "appleskinport.configuration.showSaturationHudOverlay": "Показувати насичення",
+  "appleskinport.configuration.showFoodStatsInDebugOverlay": "Показувати значення їжі на екрані налагодження",
+  "appleskinport.configuration.showVanillaAnimationsOverlay": "Анімувати іконки згідно зі стандартними іконками Minecraft",
+  "appleskinport.configuration.maxHudOverlayFlashAlpha": "Максимальна непрозорість миготіння іконок",
+
+  "fml.menu.mods.info.description.appleskinport": "Додає різноманітні покращення інтерфейсу, пов'язані з їжею"
+}

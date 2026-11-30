@@ -1,0 +1,16 @@
+{
+  "text.autoconfig.appleskinport.title": "AppleSkin",
+  "text.autoconfig.appleskinport.option.showFoodValuesInTooltip": "아이템 설명에 회복량 표시",
+  "text.autoconfig.appleskinport.option.showFoodValuesInTooltipAlways": "아이템 설명에 회복량 항상 표시",
+  "text.autoconfig.appleskinport.option.showFoodValuesHudOverlay": "들고 있는 아이템의 회복량을 오버레이에 표시",
+  "text.autoconfig.appleskinport.option.showFoodValuesHudOverlayWhenOffhand": "다른 손에 든 아이템의 회복량을 오버레이에 표시",
+  "text.autoconfig.appleskinport.option.showFoodHealthHudOverlay": "체력 회복량을 오버레이 표시",
+  "text.autoconfig.appleskinport.option.showFoodExhaustionHudUnderlay": "소진량을 언더레이에 표시",
+  "text.autoconfig.appleskinport.option.showSaturationHudOverlay": "포만감을 오버레이에 표시",
+  "text.autoconfig.appleskinport.option.showFoodDebugInfo": "디버그 화면에 회복량 표시",
+  "text.autoconfig.appleskinport.option.showVanillaAnimationsOverlay": "허기 HUD에 애니메이션 적용",
+  "text.autoconfig.appleskinport.option.maxHudOverlayFlashAlpha": "발광 HUD의 최대 투명도 값",
+
+  "modmenu.summaryTranslation.appleskinport": "음식과 관련된 HUD에 다양한 개선 사항을 추가합니다.",
+  "modmenu.descriptionTranslation.appleskinport": "음식과 관련된 HUD에 다양한 개선 사항을 추가합니다."
+}

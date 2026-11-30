@@ -1,0 +1,16 @@
+{
+  "text.autoconfig.appleskinport.title": "AppleSkin",
+  "text.autoconfig.appleskinport.option.showFoodValuesInTooltip": "Ցույց տալ սննդի արժեքները հուշումում",
+  "text.autoconfig.appleskinport.option.showFoodValuesInTooltipAlways": "Միշտ ցույց տալ սննդի արժեքները հուշումում",
+  "text.autoconfig.appleskinport.option.showFoodValuesHudOverlay": "Ցույց տալ պահված սննդից վերականգնված քաղցը",
+  "text.autoconfig.appleskinport.option.showFoodValuesHudOverlayWhenOffhand": "Ցույց տալ սննդի ծածկույթը ձեռքից դուրս",
+  "text.autoconfig.appleskinport.option.showFoodHealthHudOverlay": "Ցույց տալ գնահատված առողջության ծածկույթը",
+  "text.autoconfig.appleskinport.option.showFoodExhaustionHudUnderlay": "Ցույց տալ սովի գիծը",
+  "text.autoconfig.appleskinport.option.showSaturationHudOverlay": "Ցույց տալ հագեցվախության ծածկույթը",
+  "text.autoconfig.appleskinport.option.showFoodDebugInfo": "Ցուցադրել սննդի արժեքները վրիպազերծման էկրանում",
+  "text.autoconfig.appleskinport.option.showVanillaAnimationsOverlay": "Անիմացրեք HUD պատկերակները՝ Minecraft-ին համապատասխանելու համար",
+  "text.autoconfig.appleskinport.option.maxHudOverlayFlashAlpha": "Մաքսկիմալ անթափանցիկություն ծածկույթի թարթման ժամանակ",
+
+  "modmenu.summaryTranslation.appleskinport": "Ավելացնում է սննդի հետ կապված տարբեր HUD բարելավումներ",
+  "modmenu.descriptionTranslation.appleskinport": "Ավելացնում է սննդի հետ կապված տարբեր HUD բարելավումներ"
+}

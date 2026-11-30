@@ -1,0 +1,16 @@
+{
+  "text.autoconfig.appleskinport.title": "AppleSkin",
+  "text.autoconfig.appleskinport.option.showFoodValuesInTooltip": "Açıklamada yemek değerini göster",
+  "text.autoconfig.appleskinport.option.showFoodValuesInTooltipAlways": "Açıklamada her zaman yemek değerini göster",
+  "text.autoconfig.appleskinport.option.showFoodValuesHudOverlay": "Tutulan yemekten kazanılacak açlığı göster",
+  "text.autoconfig.appleskinport.option.showFoodValuesHudOverlayWhenOffhand": "Diğer eldeki yemekten kazanılacak açlığı göster",
+  "text.autoconfig.appleskinport.option.showFoodHealthHudOverlay": "Tahmin edilen canı göster",
+  "text.autoconfig.appleskinport.option.showFoodExhaustionHudUnderlay": "Yorulmayı göster",
+  "text.autoconfig.appleskinport.option.showSaturationHudOverlay": "Doygunluğu göster",
+  "text.autoconfig.appleskinport.option.showFoodDebugInfo": "Hata ayıklama ekranında yemek değerlerini göster",
+  "text.autoconfig.appleskinport.option.showVanillaAnimationsOverlay": "HUD ikonlarını Minecraftla eşleşmesi için animasyonla",
+  "text.autoconfig.appleskinport.option.maxHudOverlayFlashAlpha": "Yanıp sönen HUD simgelerinin maksimum alfası",
+
+  "modmenu.summaryTranslation.appleskinport": "Adds various food-related HUD improvements",
+  "modmenu.descriptionTranslation.appleskinport": "Adds various food-related HUD improvements"
+}

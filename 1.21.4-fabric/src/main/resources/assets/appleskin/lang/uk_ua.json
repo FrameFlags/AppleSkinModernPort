@@ -1,0 +1,16 @@
+{
+  "text.autoconfig.appleskinport.title": "AppleSkin",
+  "text.autoconfig.appleskinport.option.showFoodValuesInTooltip": "Показувати значення їжі у підказці",
+  "text.autoconfig.appleskinport.option.showFoodValuesInTooltipAlways": "Завжди показувати значення їжі у підказці",
+  "text.autoconfig.appleskinport.option.showFoodValuesHudOverlay": "Показувати відновлену ситність при утримуванні їжі",
+  "text.autoconfig.appleskinport.option.showFoodValuesHudOverlayWhenOffhand": "Показувати при утримуванні їжі у іншій руці",
+  "text.autoconfig.appleskinport.option.showFoodHealthHudOverlay": "Показувати приблизне відновлення здоров'я",
+  "text.autoconfig.appleskinport.option.showFoodExhaustionHudUnderlay": "Показувати виснаження",
+  "text.autoconfig.appleskinport.option.showSaturationHudOverlay": "Показувати насичення",
+  "text.autoconfig.appleskinport.option.showFoodDebugInfo": "Показувати значення їжі на екрані налагодження",
+  "text.autoconfig.appleskinport.option.showVanillaAnimationsOverlay": "Анімувати іконки згідно зі стандартними іконками Minecraft",
+  "text.autoconfig.appleskinport.option.maxHudOverlayFlashAlpha": "Максимальна непрозорість миготіння іконок",
+
+  "modmenu.summaryTranslation.appleskinport": "Додає різноманітні покращення інтерфейсу, пов'язані з їжею",
+  "modmenu.descriptionTranslation.appleskinport": "AppleSkin додає такі різноманітні покращення інтерфейсу, пов'язані з їжею, як:\n* Підказки про відновлення значень ситности та насичення від їжі\n* Візуалізація показників насичення та виснаження\n* Відображення відновлення здоров'я та ситності гравця\nтощо."
+}

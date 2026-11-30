@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "itamio.appleskinport.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ServerPlayerEntityMixin",
+    "PlayerManagerMixin",
+    "HungerManagerMixin"
+  ],
+  "client": [
+    "InGameHudMixin",
+    "MinecraftClientMixin",
+    "ItemStackMixin",
+    "TooltipComponentMixin",
+    "DebugHudMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1,
+    "maxShiftBy": 2
+  }
+}

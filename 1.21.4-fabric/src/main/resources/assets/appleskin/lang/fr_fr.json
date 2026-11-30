@@ -1,0 +1,16 @@
+{
+  "text.autoconfig.appleskinport.title": "AppleSkin",
+  "text.autoconfig.appleskinport.option.showFoodValuesInTooltip": "Montrer la nourriture dans les info-bulles",
+  "text.autoconfig.appleskinport.option.showFoodValuesInTooltipAlways": "Toujours montrer la nourriture dans les info-bulles",
+  "text.autoconfig.appleskinport.option.showFoodValuesHudOverlay": "Montrer la faim restaurée par la nourriture tenue en main",
+  "text.autoconfig.appleskinport.option.showFoodValuesHudOverlayWhenOffhand": "Montrer la faim restaurée par la nourriture tenue dans la main secondaire",
+  "text.autoconfig.appleskinport.option.showFoodHealthHudOverlay": "Montrer l'estimation de vie restaurée",
+  "text.autoconfig.appleskinport.option.showFoodExhaustionHudUnderlay": "Montrer l'épuisement",
+  "text.autoconfig.appleskinport.option.showSaturationHudOverlay": "Montrer la saturation",
+  "text.autoconfig.appleskinport.option.showFoodDebugInfo": "Montrer la nourriture sur l'écran de déboguage",
+  "text.autoconfig.appleskinport.option.showVanillaAnimationsOverlay": "Animer les icônes sur l'ATH",
+  "text.autoconfig.appleskinport.option.maxHudOverlayFlashAlpha": "Opacité des icônes clignotantes de l'ATH",
+
+  "modmenu.summaryTranslation.appleskinport": "Ajoute diverses améliorations de l'ATH liées à la nourriture",
+  "modmenu.descriptionTranslation.appleskinport": "Ajoute diverses améliorations de l'ATH liées à la nourriture"
+}

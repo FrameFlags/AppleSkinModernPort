@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+issueTrackerURL="https://github.com/squeek502/AppleSkin"
+license="The Unlicense"
+
+[[mods]]
+modId="appleskinport"
+version="${file.jarVersion}"
+displayName="AppleSkin"
+#updateJSONURL=""
+displayURL="https://github.com/squeek502/AppleSkin"
+logoFile="appleskinport.png"
+authors="squeek"
+description="Adds various food-related HUD improvements"
+
+[[dependencies.appleskinport]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.0.0-beta,)"
+    ordering="NONE"
+    side="CLIENT"

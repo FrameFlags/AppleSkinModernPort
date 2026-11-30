@@ -1,0 +1,23 @@
+{
+  "appleskinport.configuration.client": "AppleSkin",
+  "appleskinport.configuration.showFoodValuesInTooltip": "Zeige Sättigungswerte im Tooltip an",
+  "appleskinport.configuration.showFoodValuesInTooltip.tooltip": "Wenn aktiviert, zeigt die Hunger- und Sättigungswerte von Nahrung im Tooltip an, während die SHIFT-Taste gedrückt gehalten wird.",
+  "appleskinport.configuration.showFoodValuesInTooltipAlways": "Zeige Sättigungswerte immer im Tooltip an",
+  "appleskinport.configuration.showFoodValuesInTooltipAlways.tooltip": "Wenn aktiviert, werden die Hunger- und Sättigungswerte von Nahrung im Tooltip automatisch angezeigt (ohne die SHIFT-Taste gedrückt halten zu müssen)",
+  "appleskinport.configuration.showFoodValuesHudOverlay": "Zeige Hungerregeneration durch in der hand gehaltenes Essen",
+  "appleskinport.configuration.showFoodValuesHudOverlay.tooltip": "Wenn aktiviert, werden der Hunger (und die Sättigung, falls 'Sättigungsanzeige anzeigen' aktiviert ist) angezeigt, die durch das aktuell gehaltene Essen wiederhergestellt würden",
+  "appleskinport.configuration.showFoodValuesHudOverlayWhenOffhand": "Zeige Overlays für in Offhand gehaltenes Essen",
+  "appleskinport.configuration.showFoodValuesHudOverlayWhenOffhand.tooltip": "Wenn aktiviert, werden die Hunger-, Sättigungs- und Gesundheits-Overlays für das Essen in der Off-Hand angezeigt.",
+  "appleskinport.configuration.showFoodHealthHudOverlay": "Zeige geschätzte Gesundheits regeneration im Overlay",
+  "appleskinport.configuration.showFoodHealthHudOverlay.tooltip": "Wenn aktiviert, wird die geschätzte Gesundheitsregeneration durch Essen in der Gesundheitsleiste angezeigt.",
+  "appleskinport.configuration.showFoodExhaustionHudUnderlay": "Zeige Erschöpfungs-Unterlage",
+  "appleskinport.configuration.showFoodExhaustionHudUnderlay.tooltip": "Wenn aktiviert, wird deine Nahrungserschöpfung als Fortschrittsbalken hinter der Hungerleiste angezeigt.",
+  "appleskinport.configuration.showSaturationHudOverlay": "Zeige Sättigungs-Overlay",
+  "appleskinport.configuration.showSaturationHudOverlay.tooltip": "Wenn aktiviert, wird dein aktueller Sättigungswert als Overlay auf der Hungerleiste angezeigt.",
+  "appleskinport.configuration.showVanillaAnimationsOverlay": "Animiere HUD Icons passend zu Minecraft",
+  "appleskinport.configuration.showVanillaAnimationsOverlay.tooltip": "Wenn aktiviert, wird das Gesundheits- und Hunger-Overlay wackeln, um den Icon-Animationen von Minecraft zu entsprechen.",
+  "appleskinport.configuration.maxHudOverlayFlashAlpha": "Max Alpha von aufleuchtenden HUD icons",
+  "appleskinport.configuration.maxHudOverlayFlashAlpha.tooltip": "Alpha-Wert der blinkenden Icons an ihrem sichtbarsten Punkt (1.0 = vollständig opak, 0.0 = vollständig transparent).",
+
+  "neoforge.screen.mods.info.description.appleskinport": "Fügt verschiedene HUD-Verbesserungen im Zusammenhang mit Essen hinzu"
+}
