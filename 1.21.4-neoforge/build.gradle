@@ -29,6 +29,10 @@ runs {
     gameTestServer { systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id }
 }
 
+minecraft {
+    accessTransformers { file('src/main/resources/META-INF/accesstransformer.cfg') }
+}
+
 configurations { runtimeClasspath.extendsFrom localRuntime }
 
 dependencies {
