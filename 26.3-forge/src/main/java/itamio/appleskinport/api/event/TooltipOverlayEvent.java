@@ -3,10 +3,10 @@ package itamio.appleskinport.api.event;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.ItemStack;
-import net.minecraftforge.eventbus.api.Event;
+
 import net.minecraftforge.eventbus.api.ICancellableEvent;
 
-public class TooltipOverlayEvent extends Event implements ICancellableEvent
+public class TooltipOverlayEvent extends Object implements ICancellableEvent
 {
 	/**
 	 * If cancelled, will stop all rendering from happening.
