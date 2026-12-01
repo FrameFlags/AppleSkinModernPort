@@ -15,8 +15,8 @@ import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.event.TickEvent.ClientTickEvent;
 
-import net.minecraftforge.client.gui.GuiLayer;
-import net.minecraftforge.client.gui.overlay.VanillaGuiLayers;
+
+
 import net.minecraftforge.common.MinecraftForge;
 import org.jetbrains.annotations.Nullable;
 import itamio.appleskinport.ModConfig;
