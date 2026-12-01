@@ -1,40 +1,37 @@
-# Apple Skin modern port of squeek502
+# ⚠️ MANDATORY: READ THIS FIRST (AI AGENTS)
 
-An unofficial **modern port of AppleSkin by squeek502** — the original mod is at
-https://github.com/squeek502/AppleSkin and is released under the **Unlicense**.
+> **This is the entry point for ALL AI agents working in this repository.**
+> Before doing ANY work, you MUST read this file and then read EVERY file listed
+> in the "Documentation index" section below. Do not skip. Do not assume.
+> Read them in order. Then proceed with the task.
 
-**Heavy credit:** all original design, logic, HUD visuals, icons, tooltip behavior,
-and textures belong to **squeek502**. This repository contains a faithful modern
-port by Itamio. The mod name, in-game log line, mod metadata, and this page all
-credit squeek502 explicitly.
+## Project
 
-## What is ported
+Apple Skin modern port of squeek502 — unofficial modern port of AppleSkin by squeek502
+(Unlicense). Supports Minecraft 1.20.1 through 26.3 on Fabric, Forge, NeoForge.
 
-The exact upstream 26.3 source (saturation overlay, exhaustion underlay, held-food
-hunger/saturation restoration overlay, estimated-health overlay, food values in
-tooltips, and the original `icons.png` / hunger outline texture) is ported
-verbatim apart from package/namespace renames and hard-coded default config.
+## Documentation index (READ ALL OF THESE FIRST)
 
-## Currently verified variants
+All documentation lives in the `docs/` folder. Read them in this order:
 
-| Variant | Status |
-|---|---|
-| 26.3-fabric | Build + launcher green; exact upstream source |
-| 26.3-neoforge | Build + launcher green; exact upstream source |
+1. `docs/README.md` — project overview, verified variants, license/attribution, CurseForge link.
+2. `docs/MOD-TESTING.md` — all build/runtime fixes applied, how to run real launcher tests, troubleshooting.
+3. `docs/CURSEFORGE_UPLOAD.md` — CurseForge upload script usage and game-version ID mapping.
+4. `docs/PUBLISHING-HOWTO.md` — exact step-by-step of how this mod was published to CurseForge (project 1844187).
 
-`build.yml` and `runtime-test.yml` currently run these two variants. Both assert
-`APPLESKINMODERN_TEST_RESULT: PASS product=true variant=<variant>` and exactly one
-silent init line.
+## Rules for agents
 
-## Remaining work (not yet verified)
+- Always read all four docs above before making changes.
+- Credits: squeek502 (original AppleSkin, Unlicense) + Itamio (port). Never remove.
+- Do not publish 26.3-forge (disabled in CI).
+- CI must stay green: `build.yml` (13 variants) + `runtime-test.yml` (all legs).
+- Icon brightened 20% — do not revert.
+- When adding docs, put them in `docs/` and update this index.
 
-Directory scaffolds for 1.20.1, 1.21.1, 1.21.4, 1.21.8, 1.21.11 and Forge variants
-are present but **not yet compiling**: upstream's older branches use different
-Minecraft mappings, and Forge 26.3 has no upstream branch (it needs a real port of
-the networking/event layer from NeoForge to Forge). They are excluded from CI until
-each one compiles and boots. Do not publish them.
+## Quick facts
 
-## License / attribution
-
-Upstream AppleSkin is Unlicense (public domain dedication) by squeek502. The
-port keeps that license and credits the original author everywhere.
+- Repo: FrameFlags/AppleSkinModernPort (main)
+- CurseForge project: 1844187 (apple-skin-modern-port-of-squeek502), 13 files Under Review
+- Green CI runs: build 46601997498, runtime 46601997610
+EOF
+echo written
