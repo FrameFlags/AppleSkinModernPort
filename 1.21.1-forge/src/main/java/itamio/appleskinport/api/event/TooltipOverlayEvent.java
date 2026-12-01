@@ -4,7 +4,7 @@ import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.eventbus.api.Event;
-import net.minecraftforge.bus.api.ICancellableEvent;
+import net.minecraftforge.eventbus.api.ICancellableEvent;
 
 public class TooltipOverlayEvent extends Event implements ICancellableEvent
 {
