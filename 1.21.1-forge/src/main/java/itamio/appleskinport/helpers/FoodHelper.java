@@ -61,7 +61,7 @@ public class FoodHelper
 
 		FoodValuesEvent foodValuesEvent = new FoodValuesEvent(player, itemStack, defaultFood, defaultFood);
 
-		return new QueriedFoodResult(defaultFood, modifiedFood, itemStack);
+		return new QueriedFoodResult(defaultFood, defaultFood, itemStack);
 	}
 
 
