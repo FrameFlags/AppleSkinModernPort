@@ -2,7 +2,7 @@ package itamio.appleskinport.client;
 
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
+
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.resources.Identifier;
@@ -42,7 +42,7 @@ public class HUDOverlayHandler
 	private static final RandomSource random = RandomSource.create();
 
 
-	public static abstract class Overlay implements GuiLayer
+	public static abstract class Overlay
 	{
 		public abstract void render(Minecraft mc, Player player, GuiGraphicsExtractor guiGraphics, int left, int right, int top, int guiTicks);
 
