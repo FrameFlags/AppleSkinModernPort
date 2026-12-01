@@ -96,8 +96,7 @@ public class HUDOverlayHandler
 
 			// notify everyone that we should render estimated health hud
 			if (healthRenderEvent != null)
-				MinecraftForge.EVENT_BUS.post(healthRenderEvent);
-
+	
 			if (healthRenderEvent != null && !healthRenderEvent.isCanceled())
 				drawHealthOverlay(healthRenderEvent, player, flashAlpha, guiTicks);
 		}
@@ -140,7 +139,6 @@ public class HUDOverlayHandler
 
 			// notify everyone that we should render hunger hud overlay
 			HUDOverlayEvent.HungerRestored renderRenderEvent = new HUDOverlayEvent.HungerRestored(stats.getFoodLevel(), heldItem, modifiedFoodProperties, right, top - foodIconsOffset, guiGraphics);
-			MinecraftForge.EVENT_BUS.post(renderRenderEvent);
 			if (renderRenderEvent.isCanceled())
 				return;
 
@@ -174,8 +172,7 @@ public class HUDOverlayHandler
 
 			// notify everyone that we should render saturation hud overlay
 			if (!saturationRenderEvent.isCanceled())
-				MinecraftForge.EVENT_BUS.post(saturationRenderEvent);
-
+	
 			// the render saturation event maybe cancelled by other mods
 			if (saturationRenderEvent.isCanceled())
 				return;
@@ -218,7 +215,6 @@ public class HUDOverlayHandler
 
 			// Notify everyone that we should render exhaustion hud overlay
 			HUDOverlayEvent.Exhaustion renderEvent = new HUDOverlayEvent.Exhaustion(exhaustion, right, top - foodIconsOffset, guiGraphics);
-			MinecraftForge.EVENT_BUS.post(renderEvent);
 			if (!renderEvent.isCanceled())
 				drawExhaustionOverlay(renderEvent, player, 1f);
 		}

@@ -4,9 +4,9 @@ import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.ItemStack;
 
-import net.minecraftforge.eventbus.api.ICancellableEvent;
 
-public class HUDOverlayEvent extends Object implements ICancellableEvent
+
+public class HUDOverlayEvent extends Object 
 {
 	/**
 	 * If cancelled, will stop all rendering of the exhaustion meter.

@@ -4,9 +4,9 @@ import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.ItemStack;
 
-import net.minecraftforge.eventbus.api.ICancellableEvent;
 
-public class TooltipOverlayEvent extends Object implements ICancellableEvent
+
+public class TooltipOverlayEvent extends Object 
 {
 	/**
 	 * If cancelled, will stop all rendering from happening.
