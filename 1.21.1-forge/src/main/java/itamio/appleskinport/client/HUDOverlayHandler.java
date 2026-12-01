@@ -45,19 +45,6 @@ public class HUDOverlayHandler
 
 	private static final RandomSource random = RandomSource.create();
 
-	public static void renderAll(GuiGraphics guiGraphics, float partialTicks)
-	{
-		Minecraft mc = Minecraft.getInstance();
-		if (mc.player == null || mc.options.hideGui) return;
-		int top = mc.gui.getGuiTicks() > 0 ? mc.getWindow().getGuiScaledHeight() - 49 : 0;
-		int left = guiGraphics.guiWidth() / 2 - 91;
-		int right = guiGraphics.guiWidth() / 2 + 91;
-		int guiTicks = mc.gui.getGuiTicks();
-		new HealthOverlay().render(mc, mc.player, guiGraphics, left, right, top, guiTicks);
-		new HungerOverlay().render(mc, mc.player, guiGraphics, left, right, top, guiTicks);
-		new SaturationOverlay().render(mc, mc.player, guiGraphics, left, right, top, guiTicks);
-		new ExhaustionOverlay().render(mc, mc.player, guiGraphics, left, right, top, guiTicks);
-	}
 
 	public static abstract class Overlay implements LayeredDraw.Layer
 	{
