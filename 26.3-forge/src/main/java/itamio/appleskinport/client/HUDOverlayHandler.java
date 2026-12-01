@@ -14,7 +14,7 @@ import net.minecraft.world.food.FoodData;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.event.TickEvent.ClientTickEvent;
-import net.minecraftforge.client.event.RegisterGuiLayersEvent;
+
 import net.minecraftforge.client.gui.GuiLayer;
 import net.minecraftforge.client.gui.overlay.VanillaGuiLayers;
 import net.minecraftforge.common.MinecraftForge;
@@ -39,11 +39,6 @@ public class HUDOverlayHandler
 	private static final HeldFoodCache heldFood = new HeldFoodCache();
 
 	private static final RandomSource random = RandomSource.create();
-
-	public static void register(RegisterGuiLayersEvent event)
-	{
-		// Forge variants render the overlays from a RenderGuiEvent.Post listener instead.
-	}
 
 	public static void renderAll(GuiGraphics guiGraphics, float partialTicks)
 	{
