@@ -8,7 +8,7 @@ public class TextureHelper
 	public static final ResourceLocation HUNGER_OUTLINE_SPRITE = ResourceLocation.fromNamespaceAndPath("appleskin", "tooltip_hunger_outline");
 
 	// Hunger
-	public static final ResourceLocation FOOD_EMPTY_HUNGER_TEXTURE = ResourceLocation.fromNamespaceAndPath("hud/food_empty_hunger");
+	public static final ResourceLocation FOOD_EMPTY_HUNGER_TEXTURE = ResourceLocation.withDefaultNamespace("hud/food_empty_hunger");
 	public static final ResourceLocation FOOD_HALF_HUNGER_TEXTURE = ResourceLocation.withDefaultNamespace("hud/food_half_hunger");
 	public static final ResourceLocation FOOD_FULL_HUNGER_TEXTURE = ResourceLocation.withDefaultNamespace("hud/food_full_hunger");
 	public static final ResourceLocation FOOD_EMPTY_TEXTURE = ResourceLocation.withDefaultNamespace("hud/food_empty");

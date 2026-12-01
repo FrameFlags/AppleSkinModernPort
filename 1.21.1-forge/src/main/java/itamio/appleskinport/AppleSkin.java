@@ -18,8 +18,7 @@ public class AppleSkin {
         var bus = FMLJavaModLoadingContext.get().getModEventBus();
         if (FMLEnvironment.dist.isClient()) {
             bus.addListener(this::preInitClient);
-            bus.addListener(this::onRenderGui);
-            bus.addListener(this::onRegisterClientTooltipComponentFactories);
+                        bus.addListener(this::onRegisterClientTooltipComponentFactories);
         }
     }
     private void preInitClient(net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent e) {
