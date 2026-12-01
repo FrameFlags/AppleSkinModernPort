@@ -4,7 +4,7 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.fml.loading.FMLEnvironment;
 import net.minecraftforge.client.event.RegisterClientTooltipComponentFactoriesEvent;
-import net.minecraftforge.client.event.RenderGuiEvent.Post;
+import net.minecraftforge.client.event.RenderGuiOverlayEvent;
 import itamio.appleskinport.client.HUDOverlayHandler;
 import itamio.appleskinport.client.TooltipOverlayHandler;
 
@@ -28,7 +28,7 @@ public class AppleSkin {
     private void onRegisterClientTooltipComponentFactories(RegisterClientTooltipComponentFactoriesEvent e) {
         TooltipOverlayHandler.register(e);
     }
-    private void onRenderGui(Post e) {
-        HUDOverlayHandler.renderAll(e.getGuiGraphics(), e.getPartialTick());
+    private void onRenderGui(RenderGuiOverlayEvent e) {
+        HUDOverlayHandler.renderAll(e.getGuiGraphics(), e.getPartialTick().getGameTimeDeltaPartialTick(false));
     }
 }
