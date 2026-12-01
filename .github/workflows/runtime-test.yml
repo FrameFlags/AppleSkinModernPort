@@ -49,6 +49,8 @@ jobs:
           mkdir -p run/mods
           cp "${{ matrix.variant }}"/build/libs/appleskinmodernport-${{ matrix.variant }}-1.0.0.jar run/mods/
           ls -la run/mods
+      - name: Install OpenAL (audio) libs
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libopenal1 libopenal-dev
       - name: Launch Minecraft ${{ matrix.mc }} (${{ matrix.loader }})
         uses: headlesshq/mc-runtime-test@5.0.0
         with:
