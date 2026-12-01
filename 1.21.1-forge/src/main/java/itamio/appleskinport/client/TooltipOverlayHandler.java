@@ -123,9 +123,6 @@ public class TooltipOverlayHandler
 
 			// Notify everyone that we should render tooltip overlay
 			TooltipOverlayEvent.Render renderEvent = new TooltipOverlayEvent.Render(itemStack, x, y, guiGraphics, defaultFood, modifiedFood);
-			MinecraftForge.EVENT_BUS.post(renderEvent);
-			if (renderEvent.isCanceled())
-				return;
 
 			x = renderEvent.x;
 			y = renderEvent.y;
@@ -292,15 +289,11 @@ public class TooltipOverlayHandler
 		FoodProperties modifiedFood = queriedFoodResult.modifiedFoodProperties;
 
 		FoodValuesEvent foodValuesEvent = new FoodValuesEvent(mc.player, hoveredStack, defaultFood, modifiedFood);
-		MinecraftForge.EVENT_BUS.post(foodValuesEvent);
-		defaultFood = foodValuesEvent.defaultFoodProperties;
-		modifiedFood = foodValuesEvent.modifiedFoodProperties;
+		defaultFood = defaultFood;
+		modifiedFood = modifiedFood;
 
 		// Notify everyone that we should render tooltip overlay
 		TooltipOverlayEvent.Pre prerenderEvent = new TooltipOverlayEvent.Pre(hoveredStack, defaultFood, modifiedFood);
-		MinecraftForge.EVENT_BUS.post(prerenderEvent);
-		if (prerenderEvent.isCanceled())
-			return;
 
 		FoodTooltip foodTooltip = new FoodTooltip(prerenderEvent.itemStack, defaultFood, modifiedFood, mc.player);
 		if (foodTooltip.shouldRenderHungerBars())

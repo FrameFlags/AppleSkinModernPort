@@ -60,9 +60,8 @@ public class FoodHelper
 		FoodProperties defaultFood = getDefaultFoodValues(itemStack, player);
 
 		FoodValuesEvent foodValuesEvent = new FoodValuesEvent(player, itemStack, defaultFood, defaultFood);
-		MinecraftForge.EVENT_BUS.post(foodValuesEvent);
 
-		return new QueriedFoodResult(foodValuesEvent.defaultFoodProperties, foodValuesEvent.modifiedFoodProperties, itemStack);
+		return new QueriedFoodResult(defaultFood, modifiedFood, itemStack);
 	}
 
 
