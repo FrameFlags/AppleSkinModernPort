@@ -274,7 +274,6 @@ public class TooltipOverlayHandler
 		}
 	}
 
-	@SubscribeEvent
 	public void gatherTooltips(RenderTooltipEvent.GatherComponents event)
 	{
 		if (event.isCanceled())
