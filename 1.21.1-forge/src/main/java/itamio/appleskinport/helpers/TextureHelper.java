@@ -32,7 +32,7 @@ public class TextureHelper
 	}
 
 	// Hearts
-	public static final ResourceLocation HEART_CONTAINER = ResourceLocation.fromNamespaceAndPath("hud/heart/container");
+	public static final ResourceLocation HEART_CONTAINER = ResourceLocation.withDefaultNamespace("hud/heart/container");
 	public static final ResourceLocation HEART_HARDCORE_CONTAINER = ResourceLocation.withDefaultNamespace("hud/heart/container_hardcore");
 	public static final ResourceLocation HEART_FULL = ResourceLocation.withDefaultNamespace("hud/heart/full");
 	public static final ResourceLocation HEART_HARDCORE_FULL = ResourceLocation.withDefaultNamespace("hud/heart/hardcore_full");
