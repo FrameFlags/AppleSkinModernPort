@@ -59,7 +59,7 @@ jobs:
           java: ${{ matrix.java }}
           fabric-api: ${{ matrix.api }}
           cache-mc: "false"
-          headlessmc-command: '--offline --jvm "-DMcRuntimeGameTest=false -Djava.awt.headless=true"'
+          headlessmc-command: '--jvm "-DMcRuntimeGameTest=false -Djava.awt.headless=true"'
       - name: Assert behavior marker
         shell: bash
         run: |
